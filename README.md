@@ -3,4 +3,4 @@ Ini adalah proyek analisis sentimen pada ulasan aplikasi Maxim Merchant di Googl
 
 Catatan: Hasil scrapping terakhir diambil pada tanggal 31 Mei 2025
 
-Hasil scrappig ditulis dalam bentuk artikel yang telah terpublikasi di JDMIS: Journal of Data Mining and Information Systems, yang dapat diakses pada tautan berikut: https://journal.yp3a.org/index.php/jdmis/article/view/4765
+Hasil analisis sentimen ditulis dalam bentuk artikel yang telah terpublikasi di JDMIS: Journal of Data Mining and Information Systems, yang dapat diakses pada tautan berikut: https://journal.yp3a.org/index.php/jdmis/article/view/4765
